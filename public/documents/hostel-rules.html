@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Hostel Rules and Regulations</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 20px;
+            color: #333;
+        }
+        h1 {
+            color: #2563eb;
+            text-align: center;
+            border-bottom: 3px solid #2563eb;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #3b82f6;
+            margin-top: 30px;
+        }
+        ul {
+            margin-left: 20px;
+        }
+        li {
+            margin-bottom: 10px;
+        }
+        .highlight-box {
+            background: #eff6ff;
+            padding: 15px;
+            border-left: 4px solid #2563eb;
+            margin: 15px 0;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #2563eb;
+        }
+        .action-buttons {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            display: flex;
+            gap: 10px;
+        }
+        .btn {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.3s;
+        }
+        .btn-print {
+            background: #2563eb;
+            color: white;
+        }
+        .btn-print:hover {
+            background: #1e40af;
+        }
+        .btn-download {
+            background: #10b981;
+            color: white;
+        }
+        .btn-download:hover {
+            background: #059669;
+        }
+        .warning-box {
+            background: #fef2f2;
+            padding: 15px;
+            border-left: 4px solid #dc2626;
+            margin: 20px 0;
+        }
+        @media print {
+            .action-buttons { display: none; }
+        }
+    </style>
+</head>
+<body>
+    <div class="action-buttons">
+        <button onclick="window.print()" class="btn btn-print">🖨️ Print</button>
+        <button onclick="window.print()" class="btn btn-download">📥 Download PDF</button>
+    </div>
+    <div class="header">
+        <div class="logo">S.R. Hospital & Medical Institute</div>
+        <p>Nursing College</p>
+    </div>
+
+    <h1>Hostel Rules and Regulations</h1>
+
+    <h2>General Rules And Regulations</h2>
+    <div class="highlight-box">
+        <ul>
+            <li>Students must occupy the rooms assigned to them and are prohibited from changing or exchanging rooms without prior permission from the deputy warden or hostel authorities. <strong>Violating this rule may result in the expulsion of the concerned students from the hostel.</strong></li>
+            <li>Residents may be moved from one room to another by the deputy warden without providing any reason.</li>
+            <li>Hostel furniture must not be removed from one room to another under any circumstances. Students are responsible for the care of the furniture and fittings in their respective rooms.</li>
+            <li>Students are not allowed to use additional electrical fittings in their rooms unless permitted by the hostel authorities.</li>
+            <li>Guests and visitors are not permitted to enter any rooms assigned to residents.</li>
+            <li>Students should not organize any functions or meetings within the hostel or college campus.</li>
+            <li>Any student who is removed from the college will automatically lose their membership in the hostel.</li>
+            <li>No student should stay away from the hostel on any day without prior permission.</li>
+            <li>Students are prohibited from pasting posters, pictures, or similar items on the walls, doors, windows, or shelves.</li>
+            <li>Students should not keep large amounts of cash or valuable items such as mobile phones, cameras, electronic gadgets, or jewelry in their rooms.</li>
+            <li>The hostel will be inspected regularly by the deputy warden and other authorities.</li>
+        </ul>
+    </div>
+
+    <h2>Rules For the Students Mess</h2>
+    <div class="highlight-box">
+        <ul>
+            <li>During meals in the Mess, proper silence and discipline must be observed.</li>
+            <li>Food items are not allowed to be taken out of the Mess.</li>
+            <li>All students are expected to follow proper table manners.</li>
+            <li>Wasting food is not acceptable.</li>
+            <li>Students should leave the Mess after the rising bell or once they have finished their meal.</li>
+            <li>Suggestions or complaints can be directed to the student food committee in-charges, House Mothers, Assistant House Mothers, or the Chief Warden.</li>
+        </ul>
+    </div>
+
+    <div class="warning-box">
+        <p><strong>⚠️ Important:</strong> All students must strictly adhere to these rules and regulations. Non-compliance may result in disciplinary action, including expulsion from the hostel.</p>
+    </div>
+
+    <div style="margin-top: 30px; text-align: center; color: #666; font-size: 14px;">
+        <p>For any queries, contact the Hostel Authorities</p>
+        <p><strong>S.R. Hospital & Medical Institute</strong></p>
+    </div>
+</body>
+</html>

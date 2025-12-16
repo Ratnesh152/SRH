@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Hostel Admission & Policy</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 20px;
+            color: #333;
+        }
+        h1 {
+            color: #2563eb;
+            text-align: center;
+            border-bottom: 3px solid #2563eb;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #3b82f6;
+            margin-top: 30px;
+        }
+        h3 {
+            color: #2563eb;
+            margin-top: 20px;
+        }
+        ul {
+            margin-left: 20px;
+        }
+        li {
+            margin-bottom: 10px;
+        }
+        .highlight-box {
+            background: #eff6ff;
+            padding: 15px;
+            border-left: 4px solid #2563eb;
+            margin: 15px 0;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #2563eb;
+        }
+        .intro {
+            background: #dbeafe;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+            text-align: center;
+        }
+        .action-buttons {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            display: flex;
+            gap: 10px;
+        }
+        .btn {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.3s;
+        }
+        .btn-print {
+            background: #2563eb;
+            color: white;
+        }
+        .btn-print:hover {
+            background: #1e40af;
+        }
+        .btn-download {
+            background: #10b981;
+            color: white;
+        }
+        .btn-download:hover {
+            background: #059669;
+        }
+        .warning-box {
+            background: #fef2f2;
+            padding: 15px;
+            border-left: 4px solid #dc2626;
+            margin: 20px 0;
+            font-weight: 500;
+        }
+        @media print {
+            .action-buttons { display: none; }
+        }
+    </style>
+</head>
+<body>
+    <div class="action-buttons">
+        <button onclick="window.print()" class="btn btn-print">🖨️ Print</button>
+        <button onclick="window.print()" class="btn btn-download">📥 Download PDF</button>
+    </div>
+    <div class="header">
+        <div class="logo">S.R. Hospital & Medical Institute</div>
+        <p>Nursing College</p>
+    </div>
+
+    <h1>Hostel Admission & Policy</h1>
+
+    <div class="intro">
+        <p>S.R. Hospital and Medical Institute provides quality residential accommodation designed to support academic excellence and student well-being. The hostel is governed by clearly defined policies to ensure transparency, discipline, and smooth management. Students and parents are advised to read the following hostel admission rules and policies carefully.</p>
+    </div>
+
+    <h2>Admission Process</h2>
+    <div class="highlight-box">
+        <ul>
+            <li><strong>Application Forms:</strong> Hostel application forms are available at the Administrative Office.</li>
+            <li><strong>Room Allotment:</strong> Room allotment is strictly on a <strong>First-Come-First-Serve basis</strong>, subject to availability.</li>
+            <li><strong>Minimum Duration:</strong> The minimum duration of stay in the hostel is <strong>one academic year</strong>. Partial stay or mid-year withdrawal will not qualify for any fee refund or adjustment.</li>
+            <li><strong>Written Undertaking:</strong> Students seeking admission must submit a written undertaking affirming that they will abide by all hostel rules and regulations.</li>
+            <li><strong>Management Authority:</strong> All decisions regarding room allotment, discipline, and hostel operations rest solely with the Institutional Management, whose decision shall be final and binding.</li>
+        </ul>
+    </div>
+
+    <h2>Fee Policy & Terms</h2>
+    <div class="warning-box">
+        <p><strong>⚠️ Important Fee Information:</strong></p>
+        <ul>
+            <li>The hostel fee is charged <strong>annually</strong> and must be paid in full before or at the time of admission.</li>
+            <li>In case of mid-session withdrawal, the entire year's hostel fee remains payable and is <strong>non-refundable</strong> under any circumstances.</li>
+            <li>Until a student permanently vacates the room, no waiver, concession, or refund in the hostel fee shall be entertained.</li>
+            <li>The hostel fee includes <strong>mess charges</strong>, which are compulsory. No deductions are made for absence from meals or temporary leave.</li>
+        </ul>
+    </div>
+
+    <h2>Visitor & Conduct Rules</h2>
+    <div class="highlight-box">
+        <h3>Prior Approval Required</h3>
+        <p>Students may meet family or relatives only after prior approval from the competent hostel authority.</p>
+
+        <h3>Visitor List Submission</h3>
+        <p>A list of permitted visitors must be submitted at the time of hostel admission, approved by parents/guardians, with photographs attached.</p>
+
+        <h3>Academic Priority</h3>
+        <p>Visits or outings must not interfere with clinical postings or scheduled examinations.</p>
+    </div>
+
+    <div style="margin-top: 40px; padding: 20px; background: #fef2f2; border-radius: 8px; text-align: center;">
+        <h3 style="color: #dc2626; margin-top: 0;">⚠️ Important Notice</h3>
+        <p style="color: #666;">All students and parents must carefully read and understand these policies before applying for hostel accommodation. <strong>Admission to the hostel implies acceptance of all rules and regulations.</strong></p>
+    </div>
+
+    <div style="margin-top: 30px; text-align: center; color: #666; font-size: 14px;">
+        <p>For more information, contact the Administrative Office</p>
+        <p><strong>S.R. Hospital & Medical Institute</strong></p>
+    </div>
+</body>
+</html>
